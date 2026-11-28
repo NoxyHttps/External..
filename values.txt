@@ -1,0 +1,156 @@
+$offsets = [
+    'task_scheduler::pointer' => '0x7cf5400', // from 0x7b68f00 to 0x7cf5400
+    'task_scheduler::job_start' => '0xc8', // from 0x1d0 to 0xc8
+    'task_scheduler::job_end' => '0xd0', // from 0x1d8 to 0xd0
+    'task_scheduler::job_name' => '0x18',
+    'task_scheduler::job_stride' => '0x10', // not found
+    'task_scheduler::render_job_to_fake_datamodel' => '0x38',
+    'task_scheduler::fake_datamodel_to_datamodel' => '0x1d0', // from 0x1b0 to 0x1d0
+    'task_scheduler::render_job_to_renderview' => '0x1d0', // from 0x218 to 0x1d0
+    'task_scheduler::max_fps' => '0xb0', // from 0x1b0 to 0xb0
+    'task_scheduler::target_fps' => '0x76a8730', // not found
+
+    'datamodel::datamodel_ptr0' => '0x7c1a148', // from 0x7a8f908 to 0x7c1a148
+    'datamodel::datamodel_ptr1' => '0x1d0', // from 0x1c0 to 0x1d0
+    'datamodel::place_id' => '0x198',
+
+    'visualengine::visualengine_ptr' => '0x77c6670', // from 0x763d3d0 to 0x77c6670
+    'visualengine::view_matrix' => '0x130', // from 0x140 to 0x130
+    'visualengine::dimensions' => '0xa90', // from 0xa60 to 0xa90
+
+    'renderview::force_flag_byte' => '0x148',
+    'renderview::force_flag_bool' => '0x28d', // from 0x2cd to 0x28d
+
+    'players::local_player' => '0x130',
+
+    'player::display_name' => '0x130',
+    'player::user_id' => '0x2c8', // from 0x2b8 to 0x2c8
+    'player::team' => '0x2a0', // from 0x290 to 0x2a0
+    'player::team_color' => '0x364', // from 0x360 to 0x364
+    'player::character' => '0x398', // from 0x380 to 0x398
+
+    'base_part::primitive' => '0x148',
+    'base_part::size' => '0x1b0',
+    'base_part::position' => '0xe4',
+    'base_part::cframe_rotation' => '0xc0',
+    'base_part::assembly_linear_velocity' => '0xf0',
+    'base_part::assembly_angular_velocity' => '0xfc',
+    'base_part::can_collide' => '0x1ae',
+    'base_part::can_collide_mask' => '0x8',
+    'base_part::material' => '0x22e', // from 0x246 to 0x22e
+    'base_part::transparency' => '0xf0',
+    'base_part::color3' => '0x194',
+    'base_part::primitive_properties' => '0xa0', // not found
+    'base_part::primitive_position' => '0x90', // not found
+    'base_part::validate' => '0x6', // from 0x8 to 0x6
+    'base_part::shape' => '0x1b1',
+
+    'humanoid::humanoid_state_id' => '0x20',
+    'humanoid::move_direction' => '0x158',
+    'humanoid::floor_material' => '0x190',
+    'humanoid::health' => '0x194',
+    'humanoid::hip_height' => '0x1a0',
+    'humanoid::jump_height' => '0x1ac',
+    'humanoid::jump_power' => '0x1b0',
+    'humanoid::max_health' => '0x1b4',
+    'humanoid::max_slope_angle' => '0x1b8',
+    'humanoid::rig_type' => '0x1cc', // from 0x1c8 to 0x1cc
+    'humanoid::walk_speed' => '0x1dc', // from 0x1d4 to 0x1dc
+    'humanoid::auto_rotate' => '0x1e1', // from 0x1d9 to 0x1e1
+    'humanoid::jump' => '0x1e6', // from 0x1dd to 0x1e6
+    'humanoid::humanoid_state' => '0x8a0', // from 0x898 to 0x8a0
+    'humanoid::walk_speed_check' => '0x3c4', // from 0x3bc to 0x3c4
+
+    'value_bool::value' => '0xd0',
+    'value_int::value' => '0xd0',
+    'value_number::value' => '0xd0',
+
+    'instance::attribute_container' => '0x48',
+    'instance::attribute_list' => '0x18',
+    'instance::attribute_to_next' => '0x58',
+    'instance::attribute_to_value' => '0x18',
+    'instance::children_end' => '0x8',
+    'instance::children_start' => '0x78', // from 0x70 to 0x78
+    'instance::class_base' => '0xe48', // from 0xde8 to 0xe48
+    'instance::class_descriptor' => '0x18',
+    'instance::class_name' => '0x8',
+    'instance::name' => '0xb0',
+    'instance::parent' => '0x70', // from 0x68 to 0x70
+    'instance::current_camera' => '0x490', // from 0x488 to 0x490
+    'instance::children_stride' => '0x10', // not found
+
+    'gui_object::background_color3' => '0x548', // from 0x538 to 0x548
+    'gui_object::border_color3' => '0x554', // from 0x544 to 0x554
+    'gui_object::image' => '0x990', // from 0x9f8 to 0x990
+    'gui_object::layout_order' => '0x588', // from 0x578 to 0x588
+    'gui_object::position' => '0x518', // from 0x508 to 0x518
+    'gui_object::frame_position_x' => '0x518', // from 0x508 to 0x518
+    'gui_object::frame_position_y' => '0x520', // from 0x510 to 0x520
+    'gui_object::rich_text' => '0xb7d', // TextLabel::RichText
+    'gui_object::rotation' => '0x188',
+    'gui_object::screen_gui_enabled' => '0x4cc', // from 0x4bc to 0x4cc
+    'gui_object::size' => '0x538', // from 0x528 to 0x538
+    'gui_object::text' => '0xa60', // TextLabel::Text
+    'gui_object::text_color3' => '0xe70', // from 0xed8 to 0xe70
+    'gui_object::text_color3_fallback' => '0xe70', // from 0xed8 to 0xe70
+    'gui_object::visible' => '0x5b5', // from 0x5a5 to 0x5b5
+
+    'mouse_service::input_object' => '0x110',
+    'mouse_service::mouse_position' => '0xec',
+    'mouse_service::shiftlock_state' => '0x0', // not found
+    'mouse_service::shiftlock_state_alt' => '0x0', // not found
+    'mouse_service::sensitivity_pointer' => '0x7cb9ad0', // from 0x7b2ee10 to 0x7cb9ad0
+
+    'camera::position' => '0x11c',
+    'camera::rotation' => '0xf8',
+    'camera::subject' => '0xe8',
+    'camera::position_offset' => '0xe4', // not found
+    'camera::viewport' => '0x2ac',
+    'camera::viewport_size' => '0x2e8',
+
+    'chat::is_focused' => '0x154', // not found
+
+    'lighting::ambient' => '0xd8',
+    'lighting::brightness' => '0x120',
+    'lighting::colorshift_bottom' => '0xE4', // from 0xF0 to 0xE4
+    'lighting::colorshift_top' => '0xF0', // from 0xE4 to 0xF0
+    'lighting::exposure_compensation' => '0x12c',
+    'lighting::fog_color' => '0xfc',
+    'lighting::fog_end' => '0x134',
+    'lighting::fog_start' => '0x138',
+    'lighting::geographic_latitude' => '0x190',
+    'lighting::outdoor_ambient' => '0x108',
+
+    'sky::moon_angular_size' => '0x25c',
+    'sky::moon_texture_id' => '0xe0',
+    'sky::skybox_bk' => '0x110',
+    'sky::skybox_dn' => '0x140',
+    'sky::skybox_ft' => '0x170',
+    'sky::skybox_lf' => '0x1a0',
+    'sky::skybox_orientation' => '0x250', // from 0x254 to 0x250
+    'sky::skybox_rt' => '0x1d0',
+    'sky::skybox_up' => '0x200',
+    'sky::star_count' => '0x260',
+    'sky::sun_angular_size' => '0x264', // from 0x254 to 0x264
+    'sky::sun_texture_id' => '0x230',
+
+    'mesh_part::mesh_id' => '0x2f8', // from 0x2e8 to 0x2f8
+    'mesh_part::special_mesh_id' => '0x108',
+    'mesh_part::texture' => '0x328', // from 0x318 to 0x328
+    'special_mesh::mesh_id' => '0x108',
+    'special_mesh::scale' => '0xdc', // from 0x164 to 0xdc
+
+    'team::team_color' => '0xd0', // from 0x350 to 0xd0
+
+    'rbx_string::length' => '0x10',
+
+    'stats_item::value' => '0xc8', // from 0x2c8 to 0xc8
+
+    'workspace::gravity' => '0x210', // from 0x1d8 to 0x210
+    'workspace::gravity_container' => '0x408', // from 0x400 to 0x408
+    'workspace::primitives_pointer1' => '0x408', // from 0x400 to 0x408
+    'workspace::primitives_pointer2' => '0x280', // from 0x248 to 0x280
+
+    'replicator::nextgen_replicator' => '0x7B48E88', // not found
+    'fflags::target_time_delay_facctor_tenths' => '0x6B1CBA8' // not found
+];
